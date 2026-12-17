@@ -1,0 +1,423 @@
+/* Base */
+
+body {
+    margin: 0;
+    background-color: #0d1014;
+    color: #e8eaee;
+    font-family: Arial, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+a {
+    color: #e8eaee;
+}
+
+a:focus {
+    color: #ffb454;
+}
+
+/* Header et navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #262c35;
+}
+
+.ruban {
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    text-decoration: none;
+}
+
+.ruban span {
+    color: #ffb454;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.4rem;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #8d95a3;
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+
+nav a:focus {
+    color: #ffb454;
+}
+
+nav .bouton-cv {
+    color: #e8eaee;
+    padding: 0.35rem 0.9rem;
+    border: 1px solid #262c35;
+    border-radius: 30px 8px 30px 10px;
+}
+
+/* Sections */
+
+section {
+    padding: 4rem 2rem;
+    border-top: 1px solid #262c35;
+}
+
+h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    margin: 0 0 2rem 0;
+    font-size: 2.4rem;
+    line-height: 1;
+}
+
+.num {
+    color: #ffb454;
+    font-family: monospace;
+    font-size: 0.85rem;
+    font-weight: normal;
+}
+
+/* Accueil */
+
+#accueil {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 3rem;
+    padding-top: 4rem;
+    border-top: none;
+}
+
+.presentation {
+    flex-basis: 22rem;
+    flex-grow: 2;
+}
+
+.bonjour {
+    margin: 0 0 1rem 0;
+    color: #ffb454;
+    font-family: monospace;
+    font-size: 0.9rem;
+}
+
+h1 {
+    margin: 0;
+    font-size: 5rem;
+    line-height: 0.95;
+}
+
+h1 i {
+    display: block;
+    margin-left: 3rem;
+    color: #ffb454;
+    font-family: Georgia, serif;
+    font-size: 5.6rem;
+    font-weight: normal;
+}
+
+.statut {
+    margin: 1.8rem 0 0 0;
+    color: #8d95a3;
+    font-size: 1.2rem;
+}
+
+.statut strong {
+    color: #e8eaee;
+    font-weight: 500;
+}
+
+.boutons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    margin: 2rem 0 0 0;
+}
+
+.bouton {
+    padding: 0.75rem 1.4rem;
+    border: 1px solid #262c35;
+    border-radius: 30px 8px 30px 10px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.principal {
+    background-color: #ffb454;
+    border-color: #ffb454;
+    color: #1a1205;
+}
+
+.bouton:focus {
+    border-color: #ffb454;
+}
+
+/* À propos */
+
+.a-propos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem 4rem;
+}
+
+.texte {
+    flex-basis: 22rem;
+    flex-grow: 2;
+}
+
+.texte p {
+    margin: 0 0 1.1rem 0;
+}
+
+.texte .phrase {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    line-height: 1.25;
+}
+
+dl {
+    flex-basis: 14rem;
+    flex-grow: 1;
+    margin: 0;
+    padding-left: 1.4rem;
+    border-left: 1px solid #262c35;
+}
+
+dt {
+    margin-top: 1.2rem;
+    color: #ffb454;
+    font-family: monospace;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+}
+
+dt:first-child {
+    margin-top: 0;
+}
+
+dd {
+    margin: 0.15rem 0 0 0;
+}
+
+/* Parcours */
+
+ol {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+ol li {
+    padding: 0 0 2rem 1.5rem;
+    border-left: 2px solid #ffb454;
+}
+
+ol li:last-child {
+    padding-bottom: 0;
+}
+
+ol li + li {
+    margin-left: 2rem;
+}
+
+ol li + li + li {
+    margin-left: 0.5rem;
+}
+
+ol li + li + li + li {
+    margin-left: 1.5rem;
+}
+
+ol h3 {
+    margin: 0.15rem 0 0.2rem 0;
+    font-size: 1.45rem;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+ol p {
+    margin: 0;
+    color: #8d95a3;
+}
+
+ol .logo-formation {
+    display: block;
+    width: 56px;
+    height: 56px;
+    margin-bottom: 0.8rem;
+}
+
+ol .annee {
+    color: #ffb454;
+    font-family: monospace;
+    font-size: 0.85rem;
+}
+
+/* Compétences */
+
+.grille-competences {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1.4rem;
+}
+
+.grille-competences article {
+    flex-basis: 15rem;
+    flex-grow: 1;
+    padding: 1.5rem;
+    background-color: #14181e;
+    border: 1px solid #262c35;
+    border-radius: 5px 16px 6px 18px;
+}
+
+.grille-competences article + article {
+    margin-top: 1.5rem;
+}
+
+.grille-competences article + article + article {
+    margin-top: 3rem;
+}
+
+.grille-competences h3 {
+    margin: 0 0 1rem 0;
+    color: #8d95a3;
+    font-family: monospace;
+    font-size: 0.8rem;
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+.grille-competences ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.grille-competences li {
+    padding: 0.3rem 0.95rem 0.3rem 0.4rem;
+    background-color: #0d1014;
+    border: 1px solid #262c35;
+    border-radius: 30px 8px 28px 10px;
+    font-weight: 500;
+}
+
+.grille-competences li a {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+}
+
+.grille-competences li a:focus {
+    color: #ffb454;
+}
+
+.grille-competences li img {
+    width: 40px;
+    height: 40px;
+}
+
+/* Projets */
+
+.grille-projets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.4rem;
+}
+
+.projet {
+    flex-basis: 20rem;
+    flex-grow: 1;
+    padding: 1.8rem;
+    background-color: #14181e;
+    border: 1px solid #262c35;
+    border-radius: 6px 20px 8px 22px;
+}
+
+.projet h3 {
+    margin: 0 0 1rem 0;
+    font-size: 1.9rem;
+    line-height: 1.1;
+}
+
+.projet a {
+    text-decoration: none;
+}
+
+.projet p {
+    margin: 0;
+    color: #8d95a3;
+}
+
+.outils {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.2rem 0 0 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.outils li {
+    padding: 0.2rem 0.7rem;
+    border: 1px solid #262c35;
+    border-radius: 20px;
+    font-family: monospace;
+    font-size: 0.78rem;
+}
+
+/* Contact */
+
+.mail {
+    border-bottom: 4px solid #ffb454;
+    font-size: 2.1rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.telephone {
+    margin: 1.4rem 0 0 0;
+    font-family: monospace;
+    font-size: 1.4rem;
+}
+
+.telephone a {
+    text-decoration: none;
+}
+
+#contact .boutons {
+    margin-top: 2.2rem;
+}
+
+/* Footer */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem 2rem 2rem 2rem;
+    border-top: 1px solid #262c35;
+    color: #8d95a3;
+    font-family: monospace;
+    font-size: 0.85rem;
+}
+
+footer p {
+    margin: 0;
+}
